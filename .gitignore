@@ -1,0 +1,17 @@
+# Regenerable caches. The .npz embedding files alone are ~90 MB and are
+# rebuilt in seconds by embed.py, so they are not worth versioning.
+.cache/
+__pycache__/
+artifacts/*.npz
+
+# Run logs. Useful while working, noise in history.
+artifacts/*.txt
+*.log
+
+# Smoke-test output. These runs use a 5 MB random-weight model to check that
+# the probe's code paths execute; the numbers in them are meaningless.
+artifacts/smoke_*.json
+
+# DGX-local helpers, not part of the analysis
+fetch_models.py
+run_probes.sh

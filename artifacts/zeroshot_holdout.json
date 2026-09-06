@@ -1,0 +1,530 @@
+{
+ "n": 70,
+ "labels": [
+  "T1003.001",
+  "T1003.002",
+  "T1003.003",
+  "T1007",
+  "T1018",
+  "T1020",
+  "T1021.001",
+  "T1021.002",
+  "T1021.004",
+  "T1027.002",
+  "T1027.010",
+  "T1036",
+  "T1036.004",
+  "T1046",
+  "T1049",
+  "T1059",
+  "T1059.004",
+  "T1059.006",
+  "T1059.007",
+  "T1068",
+  "T1078",
+  "T1078.002",
+  "T1078.003",
+  "T1087.001",
+  "T1090",
+  "T1090.001",
+  "T1090.003",
+  "T1114.001",
+  "T1114.002",
+  "T1119",
+  "T1124",
+  "T1133",
+  "T1134",
+  "T1135",
+  "T1136.001",
+  "T1189",
+  "T1190",
+  "T1203",
+  "T1204.001",
+  "T1218.010",
+  "T1486",
+  "T1496.001",
+  "T1505.003",
+  "T1539",
+  "T1543.002",
+  "T1546.003",
+  "T1552.001",
+  "T1552.004",
+  "T1553.002",
+  "T1555.003",
+  "T1559.002",
+  "T1560",
+  "T1560.001",
+  "T1564.003",
+  "T1566.002",
+  "T1567.002",
+  "T1568",
+  "T1572",
+  "T1583.001",
+  "T1583.006",
+  "T1585.002",
+  "T1587.001",
+  "T1588.001",
+  "T1588.002",
+  "T1595.002",
+  "T1598.003",
+  "T1608.001",
+  "T1657",
+  "T1685.005",
+  "T1686"
+ ],
+ "min_train_support": 10,
+ "max_train_support": 80,
+ "min_test_support": 2,
+ "label_field": "technique_id",
+ "supersedes": "a4168465d0de32f39513dd44ffaecf6dc44fbb053ff1eb4edad3dcdee98a811f",
+ "n_zero_shot_test_examples": 278,
+ "n_seen_test_examples": 423,
+ "strict_labels": [
+  "T1007",
+  "T1018",
+  "T1020",
+  "T1046",
+  "T1049",
+  "T1068",
+  "T1119",
+  "T1124",
+  "T1133",
+  "T1135",
+  "T1189",
+  "T1190",
+  "T1203",
+  "T1486",
+  "T1496.001",
+  "T1539",
+  "T1572",
+  "T1657"
+ ],
+ "n_strict_test_examples": 73,
+ "train_after": {
+  "A": 2205,
+  "C": 9897
+ },
+ "neighbourhood": {
+  "T1003.001": {
+   "parent": "T1003",
+   "parent_support": 13,
+   "n_siblings_present": 6,
+   "sibling_support": 33
+  },
+  "T1003.002": {
+   "parent": "T1003",
+   "parent_support": 13,
+   "n_siblings_present": 6,
+   "sibling_support": 33
+  },
+  "T1003.003": {
+   "parent": "T1003",
+   "parent_support": 13,
+   "n_siblings_present": 6,
+   "sibling_support": 33
+  },
+  "T1007": {
+   "parent": "T1007",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1018": {
+   "parent": "T1018",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1020": {
+   "parent": "T1020",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1021.001": {
+   "parent": "T1021",
+   "parent_support": 7,
+   "n_siblings_present": 5,
+   "sibling_support": 25
+  },
+  "T1021.002": {
+   "parent": "T1021",
+   "parent_support": 7,
+   "n_siblings_present": 5,
+   "sibling_support": 25
+  },
+  "T1021.004": {
+   "parent": "T1021",
+   "parent_support": 7,
+   "n_siblings_present": 5,
+   "sibling_support": 25
+  },
+  "T1027.002": {
+   "parent": "T1027",
+   "parent_support": 120,
+   "n_siblings_present": 15,
+   "sibling_support": 462
+  },
+  "T1027.010": {
+   "parent": "T1027",
+   "parent_support": 120,
+   "n_siblings_present": 15,
+   "sibling_support": 462
+  },
+  "T1036": {
+   "parent": "T1036",
+   "parent_support": 0,
+   "n_siblings_present": 10,
+   "sibling_support": 219
+  },
+  "T1036.004": {
+   "parent": "T1036",
+   "parent_support": 0,
+   "n_siblings_present": 10,
+   "sibling_support": 219
+  },
+  "T1046": {
+   "parent": "T1046",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1049": {
+   "parent": "T1049",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1059": {
+   "parent": "T1059",
+   "parent_support": 0,
+   "n_siblings_present": 10,
+   "sibling_support": 573
+  },
+  "T1059.004": {
+   "parent": "T1059",
+   "parent_support": 0,
+   "n_siblings_present": 10,
+   "sibling_support": 573
+  },
+  "T1059.006": {
+   "parent": "T1059",
+   "parent_support": 0,
+   "n_siblings_present": 10,
+   "sibling_support": 573
+  },
+  "T1059.007": {
+   "parent": "T1059",
+   "parent_support": 0,
+   "n_siblings_present": 10,
+   "sibling_support": 573
+  },
+  "T1068": {
+   "parent": "T1068",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1078": {
+   "parent": "T1078",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 18
+  },
+  "T1078.002": {
+   "parent": "T1078",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 18
+  },
+  "T1078.003": {
+   "parent": "T1078",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 18
+  },
+  "T1087.001": {
+   "parent": "T1087",
+   "parent_support": 7,
+   "n_siblings_present": 4,
+   "sibling_support": 57
+  },
+  "T1090": {
+   "parent": "T1090",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 16
+  },
+  "T1090.001": {
+   "parent": "T1090",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 16
+  },
+  "T1090.003": {
+   "parent": "T1090",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 16
+  },
+  "T1114.001": {
+   "parent": "T1114",
+   "parent_support": 4,
+   "n_siblings_present": 2,
+   "sibling_support": 6
+  },
+  "T1114.002": {
+   "parent": "T1114",
+   "parent_support": 4,
+   "n_siblings_present": 2,
+   "sibling_support": 6
+  },
+  "T1119": {
+   "parent": "T1119",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1124": {
+   "parent": "T1124",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1133": {
+   "parent": "T1133",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1134": {
+   "parent": "T1134",
+   "parent_support": 0,
+   "n_siblings_present": 4,
+   "sibling_support": 28
+  },
+  "T1135": {
+   "parent": "T1135",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1136.001": {
+   "parent": "T1136",
+   "parent_support": 3,
+   "n_siblings_present": 3,
+   "sibling_support": 9
+  },
+  "T1189": {
+   "parent": "T1189",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1190": {
+   "parent": "T1190",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1203": {
+   "parent": "T1203",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1204.001": {
+   "parent": "T1204",
+   "parent_support": 4,
+   "n_siblings_present": 3,
+   "sibling_support": 153
+  },
+  "T1218.010": {
+   "parent": "T1218",
+   "parent_support": 2,
+   "n_siblings_present": 14,
+   "sibling_support": 141
+  },
+  "T1486": {
+   "parent": "T1486",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1496.001": {
+   "parent": "T1496",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1505.003": {
+   "parent": "T1505",
+   "parent_support": 0,
+   "n_siblings_present": 4,
+   "sibling_support": 10
+  },
+  "T1539": {
+   "parent": "T1539",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1543.002": {
+   "parent": "T1543",
+   "parent_support": 8,
+   "n_siblings_present": 4,
+   "sibling_support": 136
+  },
+  "T1546.003": {
+   "parent": "T1546",
+   "parent_support": 5,
+   "n_siblings_present": 13,
+   "sibling_support": 41
+  },
+  "T1552.001": {
+   "parent": "T1552",
+   "parent_support": 5,
+   "n_siblings_present": 7,
+   "sibling_support": 21
+  },
+  "T1552.004": {
+   "parent": "T1552",
+   "parent_support": 5,
+   "n_siblings_present": 7,
+   "sibling_support": 21
+  },
+  "T1553.002": {
+   "parent": "T1553",
+   "parent_support": 2,
+   "n_siblings_present": 5,
+   "sibling_support": 17
+  },
+  "T1555.003": {
+   "parent": "T1555",
+   "parent_support": 29,
+   "n_siblings_present": 6,
+   "sibling_support": 64
+  },
+  "T1559.002": {
+   "parent": "T1559",
+   "parent_support": 15,
+   "n_siblings_present": 2,
+   "sibling_support": 33
+  },
+  "T1560": {
+   "parent": "T1560",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 45
+  },
+  "T1560.001": {
+   "parent": "T1560",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 45
+  },
+  "T1564.003": {
+   "parent": "T1564",
+   "parent_support": 6,
+   "n_siblings_present": 12,
+   "sibling_support": 87
+  },
+  "T1566.002": {
+   "parent": "T1566",
+   "parent_support": 8,
+   "n_siblings_present": 4,
+   "sibling_support": 126
+  },
+  "T1567.002": {
+   "parent": "T1567",
+   "parent_support": 13,
+   "n_siblings_present": 3,
+   "sibling_support": 18
+  },
+  "T1568": {
+   "parent": "T1568",
+   "parent_support": 0,
+   "n_siblings_present": 2,
+   "sibling_support": 19
+  },
+  "T1572": {
+   "parent": "T1572",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1583.001": {
+   "parent": "T1583",
+   "parent_support": 4,
+   "n_siblings_present": 7,
+   "sibling_support": 35
+  },
+  "T1583.006": {
+   "parent": "T1583",
+   "parent_support": 4,
+   "n_siblings_present": 7,
+   "sibling_support": 35
+  },
+  "T1585.002": {
+   "parent": "T1585",
+   "parent_support": 4,
+   "n_siblings_present": 3,
+   "sibling_support": 19
+  },
+  "T1587.001": {
+   "parent": "T1587",
+   "parent_support": 1,
+   "n_siblings_present": 4,
+   "sibling_support": 14
+  },
+  "T1588.001": {
+   "parent": "T1588",
+   "parent_support": 0,
+   "n_siblings_present": 5,
+   "sibling_support": 27
+  },
+  "T1588.002": {
+   "parent": "T1588",
+   "parent_support": 0,
+   "n_siblings_present": 5,
+   "sibling_support": 27
+  },
+  "T1595.002": {
+   "parent": "T1595",
+   "parent_support": 1,
+   "n_siblings_present": 3,
+   "sibling_support": 4
+  },
+  "T1598.003": {
+   "parent": "T1598",
+   "parent_support": 3,
+   "n_siblings_present": 3,
+   "sibling_support": 6
+  },
+  "T1608.001": {
+   "parent": "T1608",
+   "parent_support": 1,
+   "n_siblings_present": 4,
+   "sibling_support": 11
+  },
+  "T1657": {
+   "parent": "T1657",
+   "parent_support": 0,
+   "n_siblings_present": 0,
+   "sibling_support": 0
+  },
+  "T1685.005": {
+   "parent": "T1685",
+   "parent_support": 99,
+   "n_siblings_present": 5,
+   "sibling_support": 110
+  },
+  "T1686": {
+   "parent": "T1686",
+   "parent_support": 0,
+   "n_siblings_present": 3,
+   "sibling_support": 17
+  }
+ },
+ "sha256": "ecf98345c66346c832e3c3e8e5b950d32ab23dcba081834774a3778042534ca4"
+}

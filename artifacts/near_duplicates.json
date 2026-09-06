@@ -1,0 +1,1725 @@
+{
+ "shingle_k": 5,
+ "min_threshold": 0.7,
+ "pairs": {
+  "text": [
+   {
+    "a": "relationship--006e52ca-80ac-458a-943e-0595f570fe73",
+    "b": "relationship--78dd8fdb-51c9-475b-af74-0acd1c0a0969",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--03c86a72-8298-4558-afc7-19cc09da4ff5",
+    "b": "relationship--5a393124-ffca-447e-b230-468f2c57e023",
+    "jaccard": 0.75,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1262d88d-0eb1-4d19-b84a-9793ef3e4d03",
+    "b": "relationship--89672463-a201-43c7-a24a-1e6d7a1a188a",
+    "jaccard": 0.8667,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--15cccbec-2d40-4f28-a46e-c985bbb20c87",
+    "b": "relationship--20f863a1-f7de-4d66-a564-c4adee24fdbe",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16952ba0-4fae-450b-990c-2b771efbd60f",
+    "b": "relationship--176244be-553b-48ac-8e38-9b006d6c360e",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16952ba0-4fae-450b-990c-2b771efbd60f",
+    "b": "relationship--3baf9dda-1286-4a3b-874b-7a04f0172aae",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16952ba0-4fae-450b-990c-2b771efbd60f",
+    "b": "relationship--990e1dac-f103-47c0-91d8-a5238ffc6b99",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16952ba0-4fae-450b-990c-2b771efbd60f",
+    "b": "relationship--9c555aa7-87fa-4c5d-9224-a61cd0d0157f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16c7058c-8fa5-4477-8332-9e76fcb38924",
+    "b": "relationship--56f53206-d15a-4b4d-8391-9d5dd5e0e403",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--170931d2-d803-4cc8-8e05-4218fcbb5f80",
+    "b": "relationship--8f3c8b37-8437-499b-8b13-d9d6f025a5f3",
+    "jaccard": 0.7778,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--176244be-553b-48ac-8e38-9b006d6c360e",
+    "b": "relationship--3baf9dda-1286-4a3b-874b-7a04f0172aae",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--176244be-553b-48ac-8e38-9b006d6c360e",
+    "b": "relationship--990e1dac-f103-47c0-91d8-a5238ffc6b99",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--176244be-553b-48ac-8e38-9b006d6c360e",
+    "b": "relationship--9c555aa7-87fa-4c5d-9224-a61cd0d0157f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--1a273c5c-b362-4126-b684-7751b85cbf5c",
+    "b": "relationship--c6a4b8e6-eaf7-4b56-af0a-ba0fd070e97b",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--1ac5bace-cdc2-4a1b-abad-d30ca0ed7f45",
+    "b": "relationship--3b521f87-a77d-4c8d-8ab8-ffc6dbc3d62e",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--1cfceb58-4433-45c0-bbd8-8c69de3bc24a",
+    "b": "relationship--94237ba1-b5b3-467c-8394-3414e05763ec",
+    "jaccard": 0.75,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1eb79c3a-2cee-48ff-80b1-a5c3f571a3e8",
+    "b": "relationship--fc857925-ff28-49f9-ba76-7ec2d29ba939",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--20c7d1a2-be94-4f58-83a9-7eb9e05c4449",
+    "b": "relationship--de840f88-b9d0-4f7e-b5c0-b666faa2d92f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--2107aab0-0191-46d1-abec-8d98ac916c21",
+    "b": "relationship--47b95300-a51c-4d91-9bbe-e40956df2081",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--27e91ac8-9463-4a7a-8f1f-89abeba1b02d",
+    "b": "relationship--db8530c2-ce41-4943-8a17-91502187fd06",
+    "jaccard": 0.7143,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--2851e8fa-0622-42db-b7b7-4e051fc5fbeb",
+    "b": "relationship--728dce0a-125c-4d66-8622-36d4d909352b",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--2e6e8722-d09d-402e-9ea8-ccf8412339d0",
+    "b": "relationship--673bf715-0ccc-48fd-93b5-570b417cc41a",
+    "jaccard": 0.7143,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--2e6e8722-d09d-402e-9ea8-ccf8412339d0",
+    "b": "relationship--85a1a7f3-bdcc-4473-ba3c-46d6946d6996",
+    "jaccard": 0.7143,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--313082d2-c493-4053-80c1-06300aeea8e0",
+    "b": "relationship--a1ec1602-33d6-45be-8eda-2020094e93a4",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--36b9f594-9a27-4281-a18e-9a5e7df70ad9",
+    "b": "relationship--a829622f-60cf-4e24-afce-fb89270e95cb",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--39590383-ba69-4d8f-9520-e893cd4ebcdf",
+    "b": "relationship--55ffbd77-ec97-4dca-9399-b9e4b62fbbf8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--39ce32d3-7721-4008-b74d-3549b7bb8fa7",
+    "b": "relationship--5f5af879-c239-416b-99ec-b46e2f9926a2",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3aacea96-941f-4a1d-8981-36d2a0e62cf3",
+    "b": "relationship--ed0428f5-d354-4827-8f9a-95177ce0a1cb",
+    "jaccard": 0.7778,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--3baf9dda-1286-4a3b-874b-7a04f0172aae",
+    "b": "relationship--990e1dac-f103-47c0-91d8-a5238ffc6b99",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3baf9dda-1286-4a3b-874b-7a04f0172aae",
+    "b": "relationship--9c555aa7-87fa-4c5d-9224-a61cd0d0157f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3d116ef6-d11b-4d04-9bf8-c51def11bd3b",
+    "b": "relationship--59a6ccad-02c1-4794-ac65-4d01c8ca7a3f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3d116ef6-d11b-4d04-9bf8-c51def11bd3b",
+    "b": "relationship--5d3f58bf-2192-46f9-bba3-27e917b75df6",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3d116ef6-d11b-4d04-9bf8-c51def11bd3b",
+    "b": "relationship--86847d37-f7da-4c30-ab48-2da87e6c1cff",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3d116ef6-d11b-4d04-9bf8-c51def11bd3b",
+    "b": "relationship--8ffeeb33-0757-4b74-a4ae-504145bc473f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--4901a1a4-5db0-48a5-b046-23c8bc054f3a",
+    "b": "relationship--e270a284-e4f6-43e1-b116-bb2fc43325b8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--4e50db0c-4e54-4266-b675-3b279ec45427",
+    "b": "relationship--77e0980c-de43-48a8-8df3-b924f8d91b51",
+    "jaccard": 0.8571,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--4f76fd4d-a638-41a0-90b9-bd4ada6f93f3",
+    "b": "relationship--df4b49f1-71ca-4744-8554-47bf36174d89",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--54784a8e-d827-4761-87ce-68ed55cc25f9",
+    "b": "relationship--9881b1e3-93fa-4af0-8848-69f7fe478b2f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--54e0e380-aef8-4c63-9792-ebda05affee6",
+    "b": "relationship--ab058a49-a8fc-403d-ae97-9137625c82d7",
+    "jaccard": 0.7,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--59a6ccad-02c1-4794-ac65-4d01c8ca7a3f",
+    "b": "relationship--5d3f58bf-2192-46f9-bba3-27e917b75df6",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--59a6ccad-02c1-4794-ac65-4d01c8ca7a3f",
+    "b": "relationship--86847d37-f7da-4c30-ab48-2da87e6c1cff",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--59a6ccad-02c1-4794-ac65-4d01c8ca7a3f",
+    "b": "relationship--8ffeeb33-0757-4b74-a4ae-504145bc473f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--5d3f58bf-2192-46f9-bba3-27e917b75df6",
+    "b": "relationship--86847d37-f7da-4c30-ab48-2da87e6c1cff",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--5d3f58bf-2192-46f9-bba3-27e917b75df6",
+    "b": "relationship--8ffeeb33-0757-4b74-a4ae-504145bc473f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--63759a0f-39e8-4d94-ab20-3bdba67ca502",
+    "b": "relationship--cd849a7c-f63a-4157-b4c9-9385115da08a",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--63ee7d80-372e-4841-87a4-825cb5dd7058",
+    "b": "relationship--715d1910-181b-47a8-9b3c-86cba51b8ba4",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--644d2862-2836-41dd-ba3f-05e23278a5e6",
+    "b": "relationship--f3d30d20-ee51-4976-8611-5667df771567",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--65971cda-62b8-4685-8070-3d61ded0850d",
+    "b": "relationship--ec384765-a84b-40f3-abf9-5bec1f7e5f10",
+    "jaccard": 0.75,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--65b58e05-916b-4840-b0a0-bb7fd8dc3f32",
+    "b": "relationship--c27b0834-d1b8-440f-9b35-e15e78ecd715",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--65b58e05-916b-4840-b0a0-bb7fd8dc3f32",
+    "b": "relationship--cd95d72d-033c-4881-b233-70983106cbfa",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--65b58e05-916b-4840-b0a0-bb7fd8dc3f32",
+    "b": "relationship--d705df92-50a0-4810-a893-979f73c6cdc8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--66513679-0866-4091-a346-2679db5e3cca",
+    "b": "relationship--b04c89b2-f790-4961-a012-7ccd18d1436e",
+    "jaccard": 0.7143,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--673bf715-0ccc-48fd-93b5-570b417cc41a",
+    "b": "relationship--85a1a7f3-bdcc-4473-ba3c-46d6946d6996",
+    "jaccard": 0.7333,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--6ef89fa5-cd74-499b-bbc0-3b0d83baeba1",
+    "b": "relationship--aae6444e-c9e5-4965-9499-8aa6d546b58e",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--6f757d38-9e79-4a04-9ed8-972ed69e3a63",
+    "b": "relationship--a26397b4-7959-40d7-953c-c2afec8a1f80",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--715428e2-873b-4345-b61d-8d72390cab01",
+    "b": "relationship--9420db13-b21f-4a52-b650-fe9b6b790c4a",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--738fbccb-ecc9-40cb-8d51-4f558e39b01f",
+    "b": "relationship--c1873784-f0d9-48f4-a9de-4bd1ec5038be",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--78fc38f6-88ee-4f26-84e1-7532d95a4fbe",
+    "b": "relationship--a1956344-1a2d-4193-bb20-0f65c98776fe",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--86847d37-f7da-4c30-ab48-2da87e6c1cff",
+    "b": "relationship--8ffeeb33-0757-4b74-a4ae-504145bc473f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--8769bb08-b5e3-4264-95ac-6164bdbd54f3",
+    "b": "relationship--d7af8f20-9581-4b41-a591-118842f8ba6e",
+    "jaccard": 0.8,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--9066dcee-7c80-429c-a5cc-77458e891349",
+    "b": "relationship--c69ee5f4-161a-4d2b-bad4-cc7929596bd3",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--954a1ee1-454a-4d1a-b922-620f755887b3",
+    "b": "relationship--a16a3223-06a6-453d-b044-f683bda1bf2a",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--954a1ee1-454a-4d1a-b922-620f755887b3",
+    "b": "relationship--b471fc88-4709-4e9d-91a4-8072d15e70a3",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--990e1dac-f103-47c0-91d8-a5238ffc6b99",
+    "b": "relationship--9c555aa7-87fa-4c5d-9224-a61cd0d0157f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--a16a3223-06a6-453d-b044-f683bda1bf2a",
+    "b": "relationship--b471fc88-4709-4e9d-91a4-8072d15e70a3",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--a602be33-6ed6-4f73-b7f6-10b47581707a",
+    "b": "relationship--b93cfd4f-113c-4769-81c9-e710ed0b5f4e",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--ade72dc6-559e-4a84-9024-1a862faec6a0",
+    "b": "relationship--b1c49faa-0b6f-4a0e-85da-5ab8ddeab2ce",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--aec0a948-428f-4327-b466-a0472da12928",
+    "b": "relationship--b990e235-dcf4-48c7-800d-b8a10a62eda4",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c279fb4c-666a-402c-b911-e9e5eddb51fe",
+    "b": "relationship--d3c2dfe5-1038-4b71-bcc4-5d74cb5ef3f5",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c27b0834-d1b8-440f-9b35-e15e78ecd715",
+    "b": "relationship--cd95d72d-033c-4881-b233-70983106cbfa",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c27b0834-d1b8-440f-9b35-e15e78ecd715",
+    "b": "relationship--d705df92-50a0-4810-a893-979f73c6cdc8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c50f75fe-e7a9-4190-9ca8-a28187955669",
+    "b": "relationship--cfb7e335-e7a3-4dc3-91b8-70381a888222",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--cd95d72d-033c-4881-b233-70983106cbfa",
+    "b": "relationship--d705df92-50a0-4810-a893-979f73c6cdc8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--ed46ee23-87eb-40e0-99ae-b396440f66bf",
+    "b": "relationship--f0b3c919-bf39-4bc9-9488-5f30d5407c54",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--edea1ba7-228e-49db-a340-081c0e207495",
+    "b": "relationship--ffb03265-d9d6-4dc7-ba8e-71498be4e131",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   }
+  ],
+  "text_masked": [
+   {
+    "a": "relationship--006e52ca-80ac-458a-943e-0595f570fe73",
+    "b": "relationship--78dd8fdb-51c9-475b-af74-0acd1c0a0969",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--03c86a72-8298-4558-afc7-19cc09da4ff5",
+    "b": "relationship--5a393124-ffca-447e-b230-468f2c57e023",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0743264d-1356-4f9e-96cc-8698f5e0e862",
+    "b": "relationship--22ccfcb8-cb4a-4b9e-bc2d-c0bd2701e2e9",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0a975ec6-5754-4a42-aa0f-f468d67a2c91",
+    "b": "relationship--0d116456-322a-470c-a219-6d313f801b89",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0a975ec6-5754-4a42-aa0f-f468d67a2c91",
+    "b": "relationship--166326b3-6864-4667-aee9-4d7b24cc75d8",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0a975ec6-5754-4a42-aa0f-f468d67a2c91",
+    "b": "relationship--1d90aad5-e0fb-4a8c-862a-71d3db99bae9",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0a975ec6-5754-4a42-aa0f-f468d67a2c91",
+    "b": "relationship--2dd15583-34cd-4b49-a6ba-4bd647b7ff27",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0a975ec6-5754-4a42-aa0f-f468d67a2c91",
+    "b": "relationship--4688dc57-9101-4f37-a2e3-9b89da7634ed",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0b3809c3-78a5-4121-9b51-64a9dfa60b11",
+    "b": "relationship--5614b582-eeed-4a52-a2e0-2f756f03e26c",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0b3809c3-78a5-4121-9b51-64a9dfa60b11",
+    "b": "relationship--9b363538-86e1-446a-a4f8-b3045a7e8f68",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0b3809c3-78a5-4121-9b51-64a9dfa60b11",
+    "b": "relationship--fd49b386-9455-4a23-b5eb-b673e58b9d3a",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0d116456-322a-470c-a219-6d313f801b89",
+    "b": "relationship--166326b3-6864-4667-aee9-4d7b24cc75d8",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0d116456-322a-470c-a219-6d313f801b89",
+    "b": "relationship--1d90aad5-e0fb-4a8c-862a-71d3db99bae9",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0d116456-322a-470c-a219-6d313f801b89",
+    "b": "relationship--2dd15583-34cd-4b49-a6ba-4bd647b7ff27",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0d116456-322a-470c-a219-6d313f801b89",
+    "b": "relationship--4688dc57-9101-4f37-a2e3-9b89da7634ed",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--0fa0f5d6-be0b-4a48-938c-6d9bb8b1a170",
+    "b": "relationship--65b58e05-916b-4840-b0a0-bb7fd8dc3f32",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--0fa0f5d6-be0b-4a48-938c-6d9bb8b1a170",
+    "b": "relationship--c27b0834-d1b8-440f-9b35-e15e78ecd715",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--0fa0f5d6-be0b-4a48-938c-6d9bb8b1a170",
+    "b": "relationship--cd95d72d-033c-4881-b233-70983106cbfa",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--0fa0f5d6-be0b-4a48-938c-6d9bb8b1a170",
+    "b": "relationship--d705df92-50a0-4810-a893-979f73c6cdc8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--108b7d74-30a7-40ec-997e-b47c62a5f6e7",
+    "b": "relationship--5eba2b01-da0d-4340-816b-16a4f3cc8ba6",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--108b7d74-30a7-40ec-997e-b47c62a5f6e7",
+    "b": "relationship--a7213656-7166-4b88-8d32-f388a2ef1671",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1262d88d-0eb1-4d19-b84a-9793ef3e4d03",
+    "b": "relationship--89672463-a201-43c7-a24a-1e6d7a1a188a",
+    "jaccard": 0.8667,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--15cccbec-2d40-4f28-a46e-c985bbb20c87",
+    "b": "relationship--20f863a1-f7de-4d66-a564-c4adee24fdbe",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--166326b3-6864-4667-aee9-4d7b24cc75d8",
+    "b": "relationship--1d90aad5-e0fb-4a8c-862a-71d3db99bae9",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--166326b3-6864-4667-aee9-4d7b24cc75d8",
+    "b": "relationship--2dd15583-34cd-4b49-a6ba-4bd647b7ff27",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--166326b3-6864-4667-aee9-4d7b24cc75d8",
+    "b": "relationship--4688dc57-9101-4f37-a2e3-9b89da7634ed",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--16952ba0-4fae-450b-990c-2b771efbd60f",
+    "b": "relationship--176244be-553b-48ac-8e38-9b006d6c360e",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16952ba0-4fae-450b-990c-2b771efbd60f",
+    "b": "relationship--3baf9dda-1286-4a3b-874b-7a04f0172aae",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16952ba0-4fae-450b-990c-2b771efbd60f",
+    "b": "relationship--990e1dac-f103-47c0-91d8-a5238ffc6b99",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16952ba0-4fae-450b-990c-2b771efbd60f",
+    "b": "relationship--9c555aa7-87fa-4c5d-9224-a61cd0d0157f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--16c7058c-8fa5-4477-8332-9e76fcb38924",
+    "b": "relationship--56f53206-d15a-4b4d-8391-9d5dd5e0e403",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--170931d2-d803-4cc8-8e05-4218fcbb5f80",
+    "b": "relationship--8f3c8b37-8437-499b-8b13-d9d6f025a5f3",
+    "jaccard": 0.7778,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--1754cf51-f712-4e7c-9108-fa276b9f1543",
+    "b": "relationship--f2ca9a5f-9f4a-4575-8e28-341417a09dee",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--176244be-553b-48ac-8e38-9b006d6c360e",
+    "b": "relationship--3baf9dda-1286-4a3b-874b-7a04f0172aae",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--176244be-553b-48ac-8e38-9b006d6c360e",
+    "b": "relationship--990e1dac-f103-47c0-91d8-a5238ffc6b99",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--176244be-553b-48ac-8e38-9b006d6c360e",
+    "b": "relationship--9c555aa7-87fa-4c5d-9224-a61cd0d0157f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--18ba352d-274c-4cb5-8916-d95035a2423c",
+    "b": "relationship--5beed1ca-321a-47b7-a16c-02905ad96364",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1a273c5c-b362-4126-b684-7751b85cbf5c",
+    "b": "relationship--c6a4b8e6-eaf7-4b56-af0a-ba0fd070e97b",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--1ac5bace-cdc2-4a1b-abad-d30ca0ed7f45",
+    "b": "relationship--3b521f87-a77d-4c8d-8ab8-ffc6dbc3d62e",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--1acdb1b7-8fef-481a-b4dd-291096afb8d7",
+    "b": "relationship--1cfceb58-4433-45c0-bbd8-8c69de3bc24a",
+    "jaccard": 0.75,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1acdb1b7-8fef-481a-b4dd-291096afb8d7",
+    "b": "relationship--94237ba1-b5b3-467c-8394-3414e05763ec",
+    "jaccard": 0.75,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1cfceb58-4433-45c0-bbd8-8c69de3bc24a",
+    "b": "relationship--94237ba1-b5b3-467c-8394-3414e05763ec",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1d90aad5-e0fb-4a8c-862a-71d3db99bae9",
+    "b": "relationship--2dd15583-34cd-4b49-a6ba-4bd647b7ff27",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1d90aad5-e0fb-4a8c-862a-71d3db99bae9",
+    "b": "relationship--4688dc57-9101-4f37-a2e3-9b89da7634ed",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1e902f51-efe0-4848-b47a-7e1a1664b101",
+    "b": "relationship--35f5f7b9-8b86-4390-9f99-1d56aa1ae32a",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1e902f51-efe0-4848-b47a-7e1a1664b101",
+    "b": "relationship--cb909b8f-59ba-4edd-ac04-7d9fafdcfe89",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--1eb79c3a-2cee-48ff-80b1-a5c3f571a3e8",
+    "b": "relationship--fc857925-ff28-49f9-ba76-7ec2d29ba939",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--20c7d1a2-be94-4f58-83a9-7eb9e05c4449",
+    "b": "relationship--de840f88-b9d0-4f7e-b5c0-b666faa2d92f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--2107aab0-0191-46d1-abec-8d98ac916c21",
+    "b": "relationship--47b95300-a51c-4d91-9bbe-e40956df2081",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--21ef7a27-1019-4ced-8a09-63351bbbc150",
+    "b": "relationship--a9fedca4-fd68-4e3f-a564-cb9c168a8e4e",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--2370fba0-1d66-4aad-ac01-fb63857b7732",
+    "b": "relationship--7363ed1a-6f75-4ded-9179-2fdba17f6cf1",
+    "jaccard": 0.7692,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--23d208f5-cadc-4f80-94c4-5644eaa8b7c7",
+    "b": "relationship--bd0cff5e-762e-4ba0-ab42-9bfe84e8db4f",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--27e91ac8-9463-4a7a-8f1f-89abeba1b02d",
+    "b": "relationship--db8530c2-ce41-4943-8a17-91502187fd06",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--2851e8fa-0622-42db-b7b7-4e051fc5fbeb",
+    "b": "relationship--728dce0a-125c-4d66-8622-36d4d909352b",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--2dd15583-34cd-4b49-a6ba-4bd647b7ff27",
+    "b": "relationship--4688dc57-9101-4f37-a2e3-9b89da7634ed",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--2e6e8722-d09d-402e-9ea8-ccf8412339d0",
+    "b": "relationship--673bf715-0ccc-48fd-93b5-570b417cc41a",
+    "jaccard": 0.7692,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--2e6e8722-d09d-402e-9ea8-ccf8412339d0",
+    "b": "relationship--85a1a7f3-bdcc-4473-ba3c-46d6946d6996",
+    "jaccard": 0.7692,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--313082d2-c493-4053-80c1-06300aeea8e0",
+    "b": "relationship--a1ec1602-33d6-45be-8eda-2020094e93a4",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--31a6eec8-0281-4973-a2af-ebf30e317a9f",
+    "b": "relationship--59a330b5-9ca3-4888-b81d-ce9e6ce564e5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--31a6eec8-0281-4973-a2af-ebf30e317a9f",
+    "b": "relationship--5cc793b0-cc45-439e-a994-c8884ca55fe7",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--31a6eec8-0281-4973-a2af-ebf30e317a9f",
+    "b": "relationship--7aa62231-de12-4fc9-a3dd-fcbc948fbc77",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--321a0d18-11a6-4504-add5-8ee515a43170",
+    "b": "relationship--406e78ba-fc34-4be9-9dcc-323aad40d709",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--337dc23f-d825-415d-886b-53c3457fbd56",
+    "b": "relationship--4f7d0afb-471e-42e9-9a65-8d8aa8635ac5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--337dc23f-d825-415d-886b-53c3457fbd56",
+    "b": "relationship--5014ed30-309e-4bed-af86-ec5603736342",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--3393682e-22a6-4e27-b890-747f1392741b",
+    "b": "relationship--81eaf78c-2282-4e86-baa9-820020a54031",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--35f5f7b9-8b86-4390-9f99-1d56aa1ae32a",
+    "b": "relationship--cb909b8f-59ba-4edd-ac04-7d9fafdcfe89",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--36b9f594-9a27-4281-a18e-9a5e7df70ad9",
+    "b": "relationship--a829622f-60cf-4e24-afce-fb89270e95cb",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--39590383-ba69-4d8f-9520-e893cd4ebcdf",
+    "b": "relationship--55ffbd77-ec97-4dca-9399-b9e4b62fbbf8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--39ce32d3-7721-4008-b74d-3549b7bb8fa7",
+    "b": "relationship--5f5af879-c239-416b-99ec-b46e2f9926a2",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3aacea96-941f-4a1d-8981-36d2a0e62cf3",
+    "b": "relationship--ed0428f5-d354-4827-8f9a-95177ce0a1cb",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--3baf9dda-1286-4a3b-874b-7a04f0172aae",
+    "b": "relationship--990e1dac-f103-47c0-91d8-a5238ffc6b99",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3baf9dda-1286-4a3b-874b-7a04f0172aae",
+    "b": "relationship--9c555aa7-87fa-4c5d-9224-a61cd0d0157f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3c89c7b8-facc-4225-94ba-4a5126a31adc",
+    "b": "relationship--ef8385b2-e62c-4854-9a0b-f23d6de334cd",
+    "jaccard": 0.7143,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--3d116ef6-d11b-4d04-9bf8-c51def11bd3b",
+    "b": "relationship--59a6ccad-02c1-4794-ac65-4d01c8ca7a3f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3d116ef6-d11b-4d04-9bf8-c51def11bd3b",
+    "b": "relationship--5d3f58bf-2192-46f9-bba3-27e917b75df6",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3d116ef6-d11b-4d04-9bf8-c51def11bd3b",
+    "b": "relationship--86847d37-f7da-4c30-ab48-2da87e6c1cff",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--3d116ef6-d11b-4d04-9bf8-c51def11bd3b",
+    "b": "relationship--8ffeeb33-0757-4b74-a4ae-504145bc473f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--41c193c1-8269-4a2e-9ed8-9dd51489a03f",
+    "b": "relationship--74cd7fa0-af3f-4f50-ba66-b479b57f8a74",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--47415b89-a254-49a8-95c4-7efae85cac2c",
+    "b": "relationship--b979ce29-9d89-4d81-82fb-14240af7a241",
+    "jaccard": 0.7,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--4901a1a4-5db0-48a5-b046-23c8bc054f3a",
+    "b": "relationship--e270a284-e4f6-43e1-b116-bb2fc43325b8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--4973197d-b2b7-4da2-ad4f-245beca0b389",
+    "b": "relationship--85c85045-a030-435c-a353-6d89a1feacc0",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--4e50db0c-4e54-4266-b675-3b279ec45427",
+    "b": "relationship--77e0980c-de43-48a8-8df3-b924f8d91b51",
+    "jaccard": 0.8571,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--4f76fd4d-a638-41a0-90b9-bd4ada6f93f3",
+    "b": "relationship--df4b49f1-71ca-4744-8554-47bf36174d89",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--4f7d0afb-471e-42e9-9a65-8d8aa8635ac5",
+    "b": "relationship--5014ed30-309e-4bed-af86-ec5603736342",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--54784a8e-d827-4761-87ce-68ed55cc25f9",
+    "b": "relationship--9881b1e3-93fa-4af0-8848-69f7fe478b2f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--54d5380e-07a4-49b0-8ffd-c34428c90bbe",
+    "b": "relationship--90479403-5ebb-499d-a407-11b0fcd9c911",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--54e0e380-aef8-4c63-9792-ebda05affee6",
+    "b": "relationship--ab058a49-a8fc-403d-ae97-9137625c82d7",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5614b582-eeed-4a52-a2e0-2f756f03e26c",
+    "b": "relationship--9b363538-86e1-446a-a4f8-b3045a7e8f68",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5614b582-eeed-4a52-a2e0-2f756f03e26c",
+    "b": "relationship--fd49b386-9455-4a23-b5eb-b673e58b9d3a",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--565d59a0-e2a6-45d2-b655-cff8d02f7ebf",
+    "b": "relationship--6f1ea286-593c-4255-9ea8-708e04184987",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5758382a-2ada-4d05-ad25-8ee802a9e041",
+    "b": "relationship--598e9cc3-818c-4fc0-baf3-aba229543da5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5758382a-2ada-4d05-ad25-8ee802a9e041",
+    "b": "relationship--e3f7935d-0f3a-440a-be19-ef9383914441",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5758382a-2ada-4d05-ad25-8ee802a9e041",
+    "b": "relationship--f565693e-80f4-40a8-8f28-f1a9bd0d1918",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--58fdc63b-05b4-4db9-90fe-c80f7956292f",
+    "b": "relationship--db191b70-063d-433b-a462-9f7611a5a0e2",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--598e9cc3-818c-4fc0-baf3-aba229543da5",
+    "b": "relationship--e3f7935d-0f3a-440a-be19-ef9383914441",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--598e9cc3-818c-4fc0-baf3-aba229543da5",
+    "b": "relationship--f565693e-80f4-40a8-8f28-f1a9bd0d1918",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--59a330b5-9ca3-4888-b81d-ce9e6ce564e5",
+    "b": "relationship--5cc793b0-cc45-439e-a994-c8884ca55fe7",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--59a330b5-9ca3-4888-b81d-ce9e6ce564e5",
+    "b": "relationship--7aa62231-de12-4fc9-a3dd-fcbc948fbc77",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--59a6ccad-02c1-4794-ac65-4d01c8ca7a3f",
+    "b": "relationship--5d3f58bf-2192-46f9-bba3-27e917b75df6",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--59a6ccad-02c1-4794-ac65-4d01c8ca7a3f",
+    "b": "relationship--86847d37-f7da-4c30-ab48-2da87e6c1cff",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--59a6ccad-02c1-4794-ac65-4d01c8ca7a3f",
+    "b": "relationship--8ffeeb33-0757-4b74-a4ae-504145bc473f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--5bb4954e-9e07-48c8-8733-2fee8625a723",
+    "b": "relationship--5fe0a46c-7a06-4aea-9768-d611d3f3116d",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5cc793b0-cc45-439e-a994-c8884ca55fe7",
+    "b": "relationship--7aa62231-de12-4fc9-a3dd-fcbc948fbc77",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5d3f58bf-2192-46f9-bba3-27e917b75df6",
+    "b": "relationship--86847d37-f7da-4c30-ab48-2da87e6c1cff",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--5d3f58bf-2192-46f9-bba3-27e917b75df6",
+    "b": "relationship--8ffeeb33-0757-4b74-a4ae-504145bc473f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--5e8f23be-48b6-4236-9475-89f11e769ee6",
+    "b": "relationship--67b0c62c-ce4f-4e08-8d8c-9e1fd4afe255",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5e8f23be-48b6-4236-9475-89f11e769ee6",
+    "b": "relationship--bad12e35-72da-43bb-b61b-505ed72883c5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--5eba2b01-da0d-4340-816b-16a4f3cc8ba6",
+    "b": "relationship--a7213656-7166-4b88-8d32-f388a2ef1671",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--63759a0f-39e8-4d94-ab20-3bdba67ca502",
+    "b": "relationship--cd849a7c-f63a-4157-b4c9-9385115da08a",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--63ee7d80-372e-4841-87a4-825cb5dd7058",
+    "b": "relationship--715d1910-181b-47a8-9b3c-86cba51b8ba4",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--644d2862-2836-41dd-ba3f-05e23278a5e6",
+    "b": "relationship--f3d30d20-ee51-4976-8611-5667df771567",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--645949a0-21a3-4c31-846d-33c2055d8bfd",
+    "b": "relationship--de4ae50a-0561-4d01-885a-eab60008d5eb",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--65971cda-62b8-4685-8070-3d61ded0850d",
+    "b": "relationship--ec384765-a84b-40f3-abf9-5bec1f7e5f10",
+    "jaccard": 0.75,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--65b58e05-916b-4840-b0a0-bb7fd8dc3f32",
+    "b": "relationship--c27b0834-d1b8-440f-9b35-e15e78ecd715",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--65b58e05-916b-4840-b0a0-bb7fd8dc3f32",
+    "b": "relationship--cd95d72d-033c-4881-b233-70983106cbfa",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--65b58e05-916b-4840-b0a0-bb7fd8dc3f32",
+    "b": "relationship--d705df92-50a0-4810-a893-979f73c6cdc8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--673bf715-0ccc-48fd-93b5-570b417cc41a",
+    "b": "relationship--85a1a7f3-bdcc-4473-ba3c-46d6946d6996",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--67b0c62c-ce4f-4e08-8d8c-9e1fd4afe255",
+    "b": "relationship--bad12e35-72da-43bb-b61b-505ed72883c5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--697ba5b6-f90a-45f2-a205-d0db15d39961",
+    "b": "relationship--f6072bdd-734e-4fa0-b11a-d02fed4f19ec",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--6e6828ca-7567-4302-8ed7-fa5821dc5bbc",
+    "b": "relationship--71ae6f80-3d5c-4d61-8995-5844f9f592ed",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--6e6828ca-7567-4302-8ed7-fa5821dc5bbc",
+    "b": "relationship--d36e83a0-5370-4d78-862d-4dbe8921709d",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--6e6828ca-7567-4302-8ed7-fa5821dc5bbc",
+    "b": "relationship--e8a77e9f-594d-429a-9eb0-51502af84c14",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--6e6828ca-7567-4302-8ed7-fa5821dc5bbc",
+    "b": "relationship--fc9d110c-be6f-4976-90f9-1efde4a668e5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--6ef89fa5-cd74-499b-bbc0-3b0d83baeba1",
+    "b": "relationship--aae6444e-c9e5-4965-9499-8aa6d546b58e",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--6f757d38-9e79-4a04-9ed8-972ed69e3a63",
+    "b": "relationship--a26397b4-7959-40d7-953c-c2afec8a1f80",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--715428e2-873b-4345-b61d-8d72390cab01",
+    "b": "relationship--9420db13-b21f-4a52-b650-fe9b6b790c4a",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--71ae6f80-3d5c-4d61-8995-5844f9f592ed",
+    "b": "relationship--d36e83a0-5370-4d78-862d-4dbe8921709d",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--71ae6f80-3d5c-4d61-8995-5844f9f592ed",
+    "b": "relationship--e8a77e9f-594d-429a-9eb0-51502af84c14",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--71ae6f80-3d5c-4d61-8995-5844f9f592ed",
+    "b": "relationship--fc9d110c-be6f-4976-90f9-1efde4a668e5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--738fbccb-ecc9-40cb-8d51-4f558e39b01f",
+    "b": "relationship--c1873784-f0d9-48f4-a9de-4bd1ec5038be",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--7700e443-2a26-43ba-9557-4c6f11bfbde1",
+    "b": "relationship--a68cb676-409e-483d-8af1-500d57ad1f81",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--7700e443-2a26-43ba-9557-4c6f11bfbde1",
+    "b": "relationship--c1349223-f356-4e0d-8148-bda128354347",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--77f919ce-1a18-4ee5-9979-1c9b818ca973",
+    "b": "relationship--8b65bc11-9b56-4eca-9fa2-efb7ffcbb94b",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--77f919ce-1a18-4ee5-9979-1c9b818ca973",
+    "b": "relationship--f06ee9db-1a29-412f-9584-5175eff85f28",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--78fc38f6-88ee-4f26-84e1-7532d95a4fbe",
+    "b": "relationship--a1956344-1a2d-4193-bb20-0f65c98776fe",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--7eecb510-7937-40d2-b491-7d9165b5afc1",
+    "b": "relationship--86169d65-b154-402d-918c-4b4602d71cd0",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--7eecb510-7937-40d2-b491-7d9165b5afc1",
+    "b": "relationship--c298538c-bab6-4982-9b83-17f752358932",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--825aded7-3c93-47ec-9ba5-5bd5af4e2e2b",
+    "b": "relationship--c63c7dc5-e374-4bf0-9839-0f940ac6d46c",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--82697b12-31e0-4a9f-a394-d5555b0da05f",
+    "b": "relationship--9e2b7623-69e9-4c03-a4da-df281e99f663",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--86169d65-b154-402d-918c-4b4602d71cd0",
+    "b": "relationship--c298538c-bab6-4982-9b83-17f752358932",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--86847d37-f7da-4c30-ab48-2da87e6c1cff",
+    "b": "relationship--8ffeeb33-0757-4b74-a4ae-504145bc473f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--8769bb08-b5e3-4264-95ac-6164bdbd54f3",
+    "b": "relationship--d7af8f20-9581-4b41-a591-118842f8ba6e",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--87cc66d0-7cab-4584-b86e-f2d56d492271",
+    "b": "relationship--d7d7b5e5-aceb-473b-aeaa-f1287d8d0542",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--8b4fd69e-a3c6-4721-9aed-d8235a93672e",
+    "b": "relationship--fdcda836-4a21-45d2-8269-31b82aa3c08e",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--8b65bc11-9b56-4eca-9fa2-efb7ffcbb94b",
+    "b": "relationship--f06ee9db-1a29-412f-9584-5175eff85f28",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--9066dcee-7c80-429c-a5cc-77458e891349",
+    "b": "relationship--c69ee5f4-161a-4d2b-bad4-cc7929596bd3",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--91f79ff4-3850-4e37-807a-fe303b312e23",
+    "b": "relationship--cd46796f-4a71-468a-b19f-87a13894d254",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--954a1ee1-454a-4d1a-b922-620f755887b3",
+    "b": "relationship--a16a3223-06a6-453d-b044-f683bda1bf2a",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--954a1ee1-454a-4d1a-b922-620f755887b3",
+    "b": "relationship--b471fc88-4709-4e9d-91a4-8072d15e70a3",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--95faa9d3-5d41-4f2e-8383-93b72ab43b45",
+    "b": "relationship--a1c0db19-e187-480b-85d4-6e5672480d33",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--990e1dac-f103-47c0-91d8-a5238ffc6b99",
+    "b": "relationship--9c555aa7-87fa-4c5d-9224-a61cd0d0157f",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--9b363538-86e1-446a-a4f8-b3045a7e8f68",
+    "b": "relationship--fd49b386-9455-4a23-b5eb-b673e58b9d3a",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--9ef58dda-688d-4461-b5fc-25f2ba3a9c54",
+    "b": "relationship--ba7f4c8e-860a-45fc-a9e7-bb7d0ec96a2c",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--a16a3223-06a6-453d-b044-f683bda1bf2a",
+    "b": "relationship--b471fc88-4709-4e9d-91a4-8072d15e70a3",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--a602be33-6ed6-4f73-b7f6-10b47581707a",
+    "b": "relationship--b93cfd4f-113c-4769-81c9-e710ed0b5f4e",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--a68cb676-409e-483d-8af1-500d57ad1f81",
+    "b": "relationship--c1349223-f356-4e0d-8148-bda128354347",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--ade72dc6-559e-4a84-9024-1a862faec6a0",
+    "b": "relationship--b1c49faa-0b6f-4a0e-85da-5ab8ddeab2ce",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--aec0a948-428f-4327-b466-a0472da12928",
+    "b": "relationship--b990e235-dcf4-48c7-800d-b8a10a62eda4",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c279fb4c-666a-402c-b911-e9e5eddb51fe",
+    "b": "relationship--d3c2dfe5-1038-4b71-bcc4-5d74cb5ef3f5",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c27b0834-d1b8-440f-9b35-e15e78ecd715",
+    "b": "relationship--cd95d72d-033c-4881-b233-70983106cbfa",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c27b0834-d1b8-440f-9b35-e15e78ecd715",
+    "b": "relationship--d705df92-50a0-4810-a893-979f73c6cdc8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c50f75fe-e7a9-4190-9ca8-a28187955669",
+    "b": "relationship--cfb7e335-e7a3-4dc3-91b8-70381a888222",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--c65d4006-003c-4aff-a8c7-bd5834678b58",
+    "b": "relationship--f503c254-b86c-433e-8107-585c53f23b6e",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--cd95d72d-033c-4881-b233-70983106cbfa",
+    "b": "relationship--d705df92-50a0-4810-a893-979f73c6cdc8",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--d36e83a0-5370-4d78-862d-4dbe8921709d",
+    "b": "relationship--e8a77e9f-594d-429a-9eb0-51502af84c14",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--d36e83a0-5370-4d78-862d-4dbe8921709d",
+    "b": "relationship--fc9d110c-be6f-4976-90f9-1efde4a668e5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--e3f7935d-0f3a-440a-be19-ef9383914441",
+    "b": "relationship--f565693e-80f4-40a8-8f28-f1a9bd0d1918",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--e8a77e9f-594d-429a-9eb0-51502af84c14",
+    "b": "relationship--fc9d110c-be6f-4976-90f9-1efde4a668e5",
+    "jaccard": 1.0,
+    "same_label": true,
+    "cross_group": true
+   },
+   {
+    "a": "relationship--ed46ee23-87eb-40e0-99ae-b396440f66bf",
+    "b": "relationship--f0b3c919-bf39-4bc9-9488-5f30d5407c54",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   },
+   {
+    "a": "relationship--edea1ba7-228e-49db-a340-081c0e207495",
+    "b": "relationship--ffb03265-d9d6-4dc7-ba8e-71498be4e131",
+    "jaccard": 1.0,
+    "same_label": false,
+    "cross_group": false
+   }
+  ]
+ }
+}
